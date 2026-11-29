@@ -1,0 +1,656 @@
+{
+  "version": 1,
+  "economy": {
+    "dreamEggCost": 100,
+    "lucidEggCost": 400,
+    "unownedBias": 65,
+    "unlockNights": [
+      0,
+      10,
+      25,
+      50,
+      100
+    ],
+    "plusEarlyNights": 7,
+    "wishTargets": [
+      10,
+      20,
+      40
+    ],
+    "shinyWishNights": 60,
+    "plusShinyPercent": 4,
+    "paywallPlacement": "ab"
+  },
+  "events": [
+    {
+      "id": "winter-dreams-2026",
+      "title": "Winter Dreams",
+      "tagline": "Seven frosty Pillowkins visit only while the snow falls.",
+      "start": "2026-12-01T00:00:00Z",
+      "end": "2027-01-06T23:59:59Z",
+      "accent": "#7FB8F0",
+      "accentDark": "#2E4C8C",
+      "symbol": "snowflake",
+      "goldPass": true,
+      "goldPassPerks": [
+        "Your starter's Winter Dreams pyjama",
+        "Event egg 25% off",
+        "Winter Pillowkins visit twice as often",
+        "Exclusive shiny odds doubled on event drops"
+      ],
+      "visitorChance": 0.15,
+      "goldPassVisitorChance": 0.3,
+      "egg": {
+        "name": "Snowglobe Egg",
+        "subtitle": "Winter Dreams Pillowkins only",
+        "cost": 300,
+        "goldPassCost": 225,
+        "currency": "zzz",
+        "symbol": "snowflake",
+        "colors": [
+          "#EAF6FF",
+          "#8EC5F5"
+        ],
+        "weights": {
+          "common": 45,
+          "uncommon": 30,
+          "rare": 17,
+          "epic": 7,
+          "legendary": 1
+        }
+      },
+      "snoozies": [
+        {
+          "id": "s01",
+          "name": "Flake",
+          "species": "Snow Bunny",
+          "rarity": "common",
+          "hue": 0.56,
+          "ears": "long",
+          "lore": "Melts a little when you say good night."
+        },
+        {
+          "id": "s02",
+          "name": "Cocoa",
+          "species": "Mitten Bear",
+          "rarity": "common",
+          "hue": 0.07,
+          "ears": "round",
+          "lore": "Smells faintly of hot chocolate."
+        },
+        {
+          "id": "s03",
+          "name": "Frosty",
+          "species": "Frost Fox",
+          "rarity": "uncommon",
+          "hue": 0.52,
+          "ears": "pointy",
+          "lore": "Draws frost ferns on your window while you sleep."
+        },
+        {
+          "id": "s04",
+          "name": "Pine",
+          "species": "Pinecone Hedgehog",
+          "rarity": "uncommon",
+          "hue": 0.33,
+          "ears": "pointy",
+          "lore": "Rolls up into a perfect little pinecone."
+        },
+        {
+          "id": "s05",
+          "name": "Glacier",
+          "species": "Ice Deer",
+          "rarity": "rare",
+          "hue": 0.58,
+          "ears": "horns",
+          "lore": "Its antlers hold the last light of the shortest day."
+        },
+        {
+          "id": "s06",
+          "name": "Yule",
+          "species": "Yule Dragon",
+          "rarity": "epic",
+          "hue": 0.62,
+          "ears": "horns",
+          "lore": "Breathes snow instead of fire, one flake at a time."
+        },
+        {
+          "id": "s07",
+          "name": "Borealis",
+          "species": "Northern Lights Whale",
+          "rarity": "legendary",
+          "hue": 0.47,
+          "ears": "none",
+          "lore": "Swims through the winter sky once a year. Those who saw it never forget the colours."
+        }
+      ],
+      "outfit": "winter",
+      "outfitTitle": "Winter Dreams pyjama"
+    },
+    {
+      "id": "fresh-start-2027",
+      "title": "Fresh Start",
+      "tagline": "Seven dawn Pillowkins for the nights that begin a new year.",
+      "start": "2027-01-08T00:00:00Z",
+      "end": "2027-01-31T23:59:59Z",
+      "accent": "#8FE3C0",
+      "accentDark": "#1F6B55",
+      "symbol": "sun.horizon.fill",
+      "goldPass": true,
+      "goldPassPerks": [
+        "Your starter's Sunrise party pyjama",
+        "Event egg 25% off",
+        "Dawn Pillowkins visit twice as often",
+        "Exclusive shiny odds doubled on event drops"
+      ],
+      "visitorChance": 0.15,
+      "goldPassVisitorChance": 0.3,
+      "egg": {
+        "name": "Sunrise Egg",
+        "subtitle": "Fresh Start Pillowkins only",
+        "cost": 300,
+        "goldPassCost": 225,
+        "currency": "zzz",
+        "symbol": "sun.horizon.fill",
+        "colors": [
+          "#FFF4D6",
+          "#FFB86B"
+        ],
+        "weights": {
+          "common": 45,
+          "uncommon": 30,
+          "rare": 17,
+          "epic": 7,
+          "legendary": 1
+        }
+      },
+      "snoozies": [
+        {
+          "id": "f01",
+          "name": "Dewy",
+          "species": "Dawn Sprout",
+          "rarity": "common",
+          "hue": 0.3,
+          "ears": "round",
+          "lore": "Grows one leaf for every night you keep your promise."
+        },
+        {
+          "id": "f02",
+          "name": "Pebble",
+          "species": "Resolution Tortoise",
+          "rarity": "common",
+          "hue": 0.12,
+          "ears": "none",
+          "lore": "Slow, steady, and still going in February."
+        },
+        {
+          "id": "f03",
+          "name": "Misty",
+          "species": "Fog Lamb",
+          "rarity": "uncommon",
+          "hue": 0.55,
+          "ears": "floppy",
+          "lore": "Arrives with the first grey light and leaves no footprints."
+        },
+        {
+          "id": "f04",
+          "name": "Kettle",
+          "species": "Teacup Mouse",
+          "rarity": "uncommon",
+          "hue": 0.08,
+          "ears": "round",
+          "lore": "Whistles softly when it is time to get up."
+        },
+        {
+          "id": "f05",
+          "name": "Halo",
+          "species": "Daybreak Owl",
+          "rarity": "rare",
+          "hue": 0.13,
+          "ears": "wings",
+          "lore": "Stays awake all night so you don't have to."
+        },
+        {
+          "id": "f06",
+          "name": "Midnight",
+          "species": "Countdown Cat",
+          "rarity": "epic",
+          "hue": 0.6,
+          "ears": "pointy",
+          "lore": "Still has confetti in its fur from midnight."
+        },
+        {
+          "id": "f07",
+          "name": "Solstice",
+          "species": "First-Light Phoenix",
+          "rarity": "legendary",
+          "hue": 0.09,
+          "ears": "wings",
+          "lore": "Is reborn every January from the ashes of last year's excuses."
+        }
+      ],
+      "outfit": "sunrise",
+      "outfitTitle": "Sunrise party pyjama"
+    },
+    {
+      "id": "sweet-dreams-2027",
+      "title": "Sweet Dreams",
+      "tagline": "Seven lovestruck Pillowkins, here for two weeks of soft nights.",
+      "start": "2027-02-05T00:00:00Z",
+      "end": "2027-02-21T23:59:59Z",
+      "accent": "#F7A1C4",
+      "accentDark": "#8C2E5A",
+      "symbol": "heart.fill",
+      "goldPass": true,
+      "goldPassPerks": [
+        "Your starter's Sweetheart pyjama",
+        "Event egg 25% off",
+        "Sweet Pillowkins visit twice as often",
+        "Exclusive shiny odds doubled on event drops"
+      ],
+      "visitorChance": 0.15,
+      "goldPassVisitorChance": 0.3,
+      "egg": {
+        "name": "Heartbeat Egg",
+        "subtitle": "Sweet Dreams Pillowkins only",
+        "cost": 300,
+        "goldPassCost": 225,
+        "currency": "zzz",
+        "symbol": "heart.fill",
+        "colors": [
+          "#FFE4EF",
+          "#F58BB4"
+        ],
+        "weights": {
+          "common": 45,
+          "uncommon": 30,
+          "rare": 17,
+          "epic": 7,
+          "legendary": 1
+        }
+      },
+      "snoozies": [
+        {
+          "id": "v01",
+          "name": "Truffle",
+          "species": "Chocolate Pup",
+          "rarity": "common",
+          "hue": 0.06,
+          "ears": "floppy",
+          "lore": "Leaves tiny paw prints of cocoa on the pillowcase."
+        },
+        {
+          "id": "v02",
+          "name": "Petal",
+          "species": "Rose Mouse",
+          "rarity": "common",
+          "hue": 0.95,
+          "ears": "round",
+          "lore": "Carries one petal and gives it to whoever sleeps the longest."
+        },
+        {
+          "id": "v03",
+          "name": "Cupcake",
+          "species": "Frosting Kitten",
+          "rarity": "uncommon",
+          "hue": 0.92,
+          "ears": "pointy",
+          "lore": "Sticky, sweet, and impossible to be mad at."
+        },
+        {
+          "id": "v04",
+          "name": "Blush",
+          "species": "Cheek Hamster",
+          "rarity": "uncommon",
+          "hue": 0.98,
+          "ears": "round",
+          "lore": "Turns pink when you say its name out loud."
+        },
+        {
+          "id": "v05",
+          "name": "Lovebug",
+          "species": "Heart Beetle",
+          "rarity": "rare",
+          "hue": 0.97,
+          "ears": "antenna",
+          "lore": "Its shell beats slowly, in time with yours."
+        },
+        {
+          "id": "v06",
+          "name": "Serenade",
+          "species": "Lullaby Swan",
+          "rarity": "epic",
+          "hue": 0.9,
+          "ears": "wings",
+          "lore": "Hums a song that only has one listener."
+        },
+        {
+          "id": "v07",
+          "name": "Amour",
+          "species": "Twin-Heart Dragon",
+          "rarity": "legendary",
+          "hue": 0.94,
+          "ears": "horns",
+          "lore": "Has two hearts and gives one away every February. It always grows back."
+        }
+      ],
+      "outfit": "sweet",
+      "outfitTitle": "Sweetheart pyjama"
+    },
+    {
+      "id": "lucky-dreams-2027",
+      "title": "Lucky Dreams",
+      "tagline": "Seven lucky Pillowkins and a pot of gold at the end of the night.",
+      "start": "2027-02-26T00:00:00Z",
+      "end": "2027-03-21T23:59:59Z",
+      "accent": "#7ED88F",
+      "accentDark": "#1E6B2E",
+      "symbol": "leaf.fill",
+      "goldPass": true,
+      "goldPassPerks": [
+        "Your starter's Lucky clover pyjama",
+        "Event egg 25% off",
+        "Lucky Pillowkins visit twice as often",
+        "Exclusive shiny odds doubled on event drops"
+      ],
+      "visitorChance": 0.15,
+      "goldPassVisitorChance": 0.3,
+      "egg": {
+        "name": "Clover Egg",
+        "subtitle": "Lucky Dreams Pillowkins only",
+        "cost": 300,
+        "goldPassCost": 225,
+        "currency": "zzz",
+        "symbol": "leaf.fill",
+        "colors": [
+          "#EAFBEA",
+          "#79D28A"
+        ],
+        "weights": {
+          "common": 45,
+          "uncommon": 30,
+          "rare": 17,
+          "epic": 7,
+          "legendary": 1
+        }
+      },
+      "snoozies": [
+        {
+          "id": "k01",
+          "name": "Clover",
+          "species": "Shamrock Frog",
+          "rarity": "common",
+          "hue": 0.36,
+          "ears": "none",
+          "lore": "Three leaves most nights. Four if you slept well."
+        },
+        {
+          "id": "k02",
+          "name": "Penny",
+          "species": "Copper Mole",
+          "rarity": "common",
+          "hue": 0.09,
+          "ears": "round",
+          "lore": "Digs up a coin and hides it under your pillow."
+        },
+        {
+          "id": "k03",
+          "name": "Puddle",
+          "species": "Rainbow Newt",
+          "rarity": "uncommon",
+          "hue": 0.45,
+          "ears": "none",
+          "lore": "Appears after rain, which is to say, most mornings in March."
+        },
+        {
+          "id": "k04",
+          "name": "Fiddle",
+          "species": "Jig Rabbit",
+          "rarity": "uncommon",
+          "hue": 0.33,
+          "ears": "long",
+          "lore": "Taps its foot in its sleep. Nobody knows the tune."
+        },
+        {
+          "id": "k05",
+          "name": "Nugget",
+          "species": "Gold-Dust Badger",
+          "rarity": "rare",
+          "hue": 0.14,
+          "ears": "round",
+          "lore": "Everything it touches gets a little shinier."
+        },
+        {
+          "id": "k06",
+          "name": "Prism",
+          "species": "Rainbow Unicorn",
+          "rarity": "epic",
+          "hue": 0.8,
+          "ears": "horns",
+          "lore": "Its horn splits moonlight into seven colours."
+        },
+        {
+          "id": "k07",
+          "name": "Fortune",
+          "species": "Four-Leaf Dragon",
+          "rarity": "legendary",
+          "hue": 0.38,
+          "ears": "horns",
+          "lore": "Grants one wish a year, always the same one: a good night's sleep."
+        }
+      ],
+      "outfit": "clover",
+      "outfitTitle": "Lucky clover pyjama"
+    },
+    {
+      "id": "spring-hatch-2027",
+      "title": "Spring Hatch",
+      "tagline": "Seven pastel Pillowkins hatch while the meadows wake up.",
+      "start": "2027-03-26T00:00:00Z",
+      "end": "2027-04-18T23:59:59Z",
+      "accent": "#FFD36E",
+      "accentDark": "#9A6B12",
+      "symbol": "hare.fill",
+      "goldPass": true,
+      "goldPassPerks": [
+        "Your starter's Spring chick onesie",
+        "Event egg 25% off",
+        "Spring Pillowkins visit twice as often",
+        "Exclusive shiny odds doubled on event drops"
+      ],
+      "visitorChance": 0.15,
+      "goldPassVisitorChance": 0.3,
+      "egg": {
+        "name": "Painted Egg",
+        "subtitle": "Spring Hatch Pillowkins only",
+        "cost": 300,
+        "goldPassCost": 225,
+        "currency": "zzz",
+        "symbol": "hare.fill",
+        "colors": [
+          "#FFF7E0",
+          "#FFC56E"
+        ],
+        "weights": {
+          "common": 45,
+          "uncommon": 30,
+          "rare": 17,
+          "epic": 7,
+          "legendary": 1
+        }
+      },
+      "snoozies": [
+        {
+          "id": "h01",
+          "name": "Skip",
+          "species": "Meadow Bunny",
+          "rarity": "common",
+          "hue": 0.28,
+          "ears": "long",
+          "lore": "Hides eggs it has already forgotten about."
+        },
+        {
+          "id": "h02",
+          "name": "Peep",
+          "species": "Marshmallow Chick",
+          "rarity": "common",
+          "hue": 0.14,
+          "ears": "none",
+          "lore": "Still has a bit of shell on its head. Don't mention it."
+        },
+        {
+          "id": "h03",
+          "name": "Tulip",
+          "species": "Blossom Lamb",
+          "rarity": "uncommon",
+          "hue": 0.88,
+          "ears": "floppy",
+          "lore": "Blooms a little more every morning you wake up on time."
+        },
+        {
+          "id": "h04",
+          "name": "Speckle",
+          "species": "Painted Lizard",
+          "rarity": "uncommon",
+          "hue": 0.48,
+          "ears": "none",
+          "lore": "Changes its pattern to match the egg it slept in."
+        },
+        {
+          "id": "h05",
+          "name": "Nestle",
+          "species": "Twig-Nest Robin",
+          "rarity": "rare",
+          "hue": 0.03,
+          "ears": "wings",
+          "lore": "Builds a tiny nest in the corner of your pillow."
+        },
+        {
+          "id": "h06",
+          "name": "Yolk",
+          "species": "Golden Yolk Dragon",
+          "rarity": "epic",
+          "hue": 0.12,
+          "ears": "horns",
+          "lore": "Hatched late, glows early."
+        },
+        {
+          "id": "h07",
+          "name": "Eostre",
+          "species": "Dawn Hare Spirit",
+          "rarity": "legendary",
+          "hue": 0.85,
+          "ears": "long",
+          "lore": "Wakes the whole meadow with one twitch of its ears. Seen only in spring."
+        }
+      ],
+      "outfit": "spring",
+      "outfitTitle": "Spring chick onesie"
+    },
+    {
+      "id": "starfall-2027",
+      "title": "Starfall",
+      "tagline": "Seven stardust Pillowkins fall to earth with the April meteors.",
+      "start": "2027-04-23T00:00:00Z",
+      "end": "2027-05-16T23:59:59Z",
+      "accent": "#8F8CFF",
+      "accentDark": "#2B2A80",
+      "symbol": "moon.stars.fill",
+      "goldPass": true,
+      "goldPassPerks": [
+        "Your starter's Starfall cape pyjama",
+        "Event egg 25% off",
+        "Stardust Pillowkins visit twice as often",
+        "Exclusive shiny odds doubled on event drops"
+      ],
+      "visitorChance": 0.15,
+      "goldPassVisitorChance": 0.3,
+      "egg": {
+        "name": "Meteor Egg",
+        "subtitle": "Starfall Pillowkins only",
+        "cost": 300,
+        "goldPassCost": 225,
+        "currency": "zzz",
+        "symbol": "moon.stars.fill",
+        "colors": [
+          "#E6E4FF",
+          "#8C86F0"
+        ],
+        "weights": {
+          "common": 45,
+          "uncommon": 30,
+          "rare": 17,
+          "epic": 7,
+          "legendary": 1
+        }
+      },
+      "snoozies": [
+        {
+          "id": "m01",
+          "name": "Twinkle",
+          "species": "Stardust Mouse",
+          "rarity": "common",
+          "hue": 0.7,
+          "ears": "round",
+          "lore": "Sheds glitter that is impossible to vacuum."
+        },
+        {
+          "id": "m02",
+          "name": "Orbit",
+          "species": "Moonrock Pup",
+          "rarity": "common",
+          "hue": 0.65,
+          "ears": "floppy",
+          "lore": "Circles the bed three times before landing."
+        },
+        {
+          "id": "m03",
+          "name": "Nova",
+          "species": "Glow Moth",
+          "rarity": "uncommon",
+          "hue": 0.72,
+          "ears": "antenna",
+          "lore": "Brightest just before it falls asleep."
+        },
+        {
+          "id": "m04",
+          "name": "Nebula",
+          "species": "Cloud Koala",
+          "rarity": "uncommon",
+          "hue": 0.78,
+          "ears": "round",
+          "lore": "Sleeps twenty hours a day and is proud of it."
+        },
+        {
+          "id": "m05",
+          "name": "Signal",
+          "species": "Satellite Owl",
+          "rarity": "rare",
+          "hue": 0.6,
+          "ears": "wings",
+          "lore": "Blinks once a minute, exactly on time."
+        },
+        {
+          "id": "m06",
+          "name": "Lyra",
+          "species": "Harp Fox",
+          "rarity": "epic",
+          "hue": 0.68,
+          "ears": "pointy",
+          "lore": "Named after the constellation the meteors fall from."
+        },
+        {
+          "id": "m07",
+          "name": "Cosmos",
+          "species": "Galaxy Whale",
+          "rarity": "legendary",
+          "hue": 0.74,
+          "ears": "none",
+          "lore": "Carries a whole night sky on its back. Passes by once, in spring."
+        }
+      ],
+      "outfit": "starfall",
+      "outfitTitle": "Starfall cape pyjama"
+    }
+  ]
+}
