@@ -8,5 +8,6 @@ Live content for the Pillowkins iPhone app.
   `Snoozies/Snoozies/Content/events.json` in the app repo. A file that fails validation is ignored by the app,
   which then keeps its cached or bundled copy.
 - `privacy/`: the public privacy policy (GitHub Pages), generated from `docs/privacy-policy.md` in the app repo.
+- `support/`: the public support page (App Store Support URL).
 
 Contains no personal data. Analytics are not stored here.
